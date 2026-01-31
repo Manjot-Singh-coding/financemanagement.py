@@ -1,0 +1,5 @@
+app_name='SMART FINANCE'
+myhost='localhost'
+myuser='root'
+mydb='finance_db'
+mypassword=''
